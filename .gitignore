@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+
+# 缓存与下载数据
+.cache/
+hf_cache/
+data/raw/
+data/processed/
+
+# 实验输出可按需保留
+*.log
+
+# 不上传大型模型权重
+*.pt
+*.pth
+*.onnx
+*.safetensors
