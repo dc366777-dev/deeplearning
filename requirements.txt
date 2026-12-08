@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers
+datasets
+accelerate
+Pillow
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+streamlit
+tqdm
